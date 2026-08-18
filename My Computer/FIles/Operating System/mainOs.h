@@ -4,3 +4,4 @@ void TextEditor();
 void Calculator();
 void ShutDown();
 void DotDotDot();
+void KeyTest();
